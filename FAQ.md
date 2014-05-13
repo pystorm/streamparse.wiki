@@ -1,4 +1,4 @@
-# How do I use a different Storm version?
+# How do I use a different version of Storm?
 
 Luckily, the Clojure DSL and Java APIs for Storm haven't changed that much from the 0.5.0 release version (though of course, this could change).  This allows our [Clojure wrapper](https://clojars.org/com.parsely/streamparse) to define, run and submit topologies between different releases. If you change the version of the Storm JAR via `:dependencies` in your project.clj file, you'll get support for a different Storm version for free.  Here's a sample project.clj file supporting Storm 0.8.2:
 
