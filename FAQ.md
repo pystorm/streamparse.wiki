@@ -20,7 +20,7 @@ Luckily, the Clojure DSL and Java APIs for Storm haven't changed that much from 
 
 Of course upgrading or downgrading topologies may still require manual steps if you wish to use/stop using newer features that were not available between Storm versions.
 
-# How is this different than Storm's `storm.py`?
+# How is this different from Storm's `storm.py`?
 
 Storm bundles a file, [storm.py][stormpy], which serves a prototype implementation of Storm multi-lang and `ShellSpout` / `ShellBolts` for Python. But it is not very robust (just a prototype) and isn't made available as an actual Python library that can be upgraded over time.
 
