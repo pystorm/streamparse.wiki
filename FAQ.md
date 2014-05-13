@@ -22,7 +22,7 @@ Of course upgrading or downgrading topologies may still require manual steps if 
 
 # How is this different than Storm's `storm.py`?
 
-Storm bundles a file, [storm.py][stormpy], which serves a prototype implementation of Storm multi-lang and `ShellSpout``ShellBolts` for Python. But it is not very robust (just a prototype) and isn't made available as an actual Python library that can be upgraded over time.
+Storm bundles a file, [storm.py][stormpy], which serves a prototype implementation of Storm multi-lang and `ShellSpout` / `ShellBolts` for Python. But it is not very robust (just a prototype) and isn't made available as an actual Python library that can be upgraded over time.
 
 We have also made some important changes:
 
