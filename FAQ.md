@@ -19,3 +19,19 @@ Luckily, the Clojure DSL and Java APIs for Storm haven't changed that much from 
 ```
 
 Of course upgrading or downgrading topologies may still require manual steps if you wish to use/stop using newer features that were not available between Storm versions.
+
+# How is this different than Storm's `storm.py`?
+
+Storm bundles a file, [storm.py][stormpy], which serves a prototype implementation of Storm multi-lang and `ShellSpout``ShellBolts` for Python. But it is not very robust (just a prototype) and isn't made available as an actual Python library that can be upgraded over time.
+
+We have also made some important changes:
+
+- You call `self.emit`, `self.ack`, and `self.fail` rather than `storm.emit`, `storm.ack`, or `storm.fail`.
+- `Spout.nextTuple` was renamed to `Spout.next_tuple` (hooray, Python names!).
+- The code is now neatly reorganized into modules.
+- Errors handled a little more gracefully; tracebacks are properly propagated.
+- sys.stdout/stdin are redirected to a log handler so that you can use the `print` statement.
+
+Over time, we plan to improve this library even further; e.g. supporting custom serialization formats or adding functional / generator / co-routine / decorator variants.
+
+[stormpy]: https://github.com/apache/incubator-storm/blob/master/storm-core/src/multilang/py/storm.py
