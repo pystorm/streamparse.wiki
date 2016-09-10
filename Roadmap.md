@@ -1,6 +1,6 @@
 This library's primary focus is on a few key areas core to writing, running, monitoring, and debugging clusters in Python. These are:
 
-* local execution using Storm ``LocalCluster`` (DONE)
+* local execution using Storm ``Flux`` (DONE)
 * Python dependency management, utilizing virtualenv tooling (DONE)
 * an enhanced Pythonic support library (DONE)
 * Python 3 support (DONE)
